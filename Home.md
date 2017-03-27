@@ -1,6 +1,10 @@
 # IDE Support and Tips
 
 ## Supported IDEs
+- [PHPStorm](/dereuromark/cakephp-ide-helper/wiki/PHPStorm)
+- IntelliJ
+- ... [add yours here]
+
 
 
 ## Export/Import Setting files
