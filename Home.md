@@ -1,6 +1,7 @@
 # IDE Support and Tips
+A few more tips on each IDE.
 
-## Supported IDEs
+## IDEs
 - [PHPStorm](/dereuromark/cakephp-ide-helper/wiki/PHPStorm)
 - IntelliJ
 - ... [add yours here]
