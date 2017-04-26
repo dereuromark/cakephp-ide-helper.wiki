@@ -18,7 +18,7 @@ In `Editor` => `Inspections` => `PHP`
 - Probable bugs: Assignment in condition
 
 In `Editor` => `CodeStyle` => `PHP`
-- PHPDOC: Blank lien before the first tag
+- PHPDOC: Blank line before the first tag
 - PHPDOC => Generated Doc Blocks: Use fully-qualified class names
 - Other: Blank line before return statement
 - Other => Array Declaration Style: Force short declaration style
