@@ -1,6 +1,8 @@
 # PHPStorm
 Recommended IDE (proprietary).
 
+Demo Video: https://streamable.com/nnqzg
+
 ### Must have
 
 In `Editor` => `General`
