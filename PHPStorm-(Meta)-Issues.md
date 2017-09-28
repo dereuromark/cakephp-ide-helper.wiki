@@ -13,12 +13,15 @@ Here is the non-working meta file:
 	override(
 		\Cake\ORM\BehaviorRegistry::get(0),
 		map([
-			'Search' => \Search\Model\Behavior\SearchBehavior::class,
+			'Foo' => \App\Model\Behavior\FooBehavior::class,
 		])
 	);
 ```
 
-PS: 
+Using `\Cake\Core\ObjectRegistry::get(0)` directly works, by the way.
+But since that is too generic, we have collisions here for the "Foo" string, so this is not applicable. 
+
+#### Fix for now: Use magic property instead 
 Property access works because of the CodeCompletion file:
 ```php
 $foo = $this->behaviors()->Foo;
