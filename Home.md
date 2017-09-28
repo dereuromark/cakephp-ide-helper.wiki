@@ -20,5 +20,6 @@ Feel free to do so per IDE :-)
 - NickBusey
 - skie
 - Theaxiom
+- Kareylo
 
 and more! (you can of course add yourself here)
