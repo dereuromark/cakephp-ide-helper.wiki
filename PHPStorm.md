@@ -1,8 +1,8 @@
 # PHPStorm
 Recommended IDE (proprietary).
 
-Demo Video: https://streamable.com/nnqzg
-Demo Video element() autocomplete (NEW): https://streamable.com/ixrbg
+- Demo Video: https://streamable.com/nnqzg
+- Demo Video element() autocomplete (NEW): https://streamable.com/ixrbg
 
 ### Must have
 
