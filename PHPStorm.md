@@ -21,11 +21,11 @@ In `Editor` => `Inspections` => `PHP`
 - Probable bugs: Assignment in condition
 
 In `Editor` => `CodeStyle` => `PHP`
-- PHPDOC: Blank line before the first tag
-- PHPDOC => Generated Doc Blocks: Use fully-qualified class names
-- Other: Blank line before return statement
-- Other => Array Declaration Style: Force short declaration style
-- Other => Array Declaration Style: Add a comma after last element in multiline array
+- PHPDoc: Blank line before the first tag
+- PHPDoc => Generated Doc Blocks: Use fully-qualified class names
+- Blank Lines => Before return statement [1]
+- Code Conversion => Array Declaration Style: Force short declaration style
+- Code Conversion => Array Declaration Style: Add a comma after last element in multiline array
 
 in `Plugins`:
 - Add `EditorConfig` plugin.
