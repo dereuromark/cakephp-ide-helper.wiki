@@ -15,11 +15,4 @@ Feel free to do so per IDE :-)
 
 ## A big thanks for their contribution to the project
 
-- ADmad
-- saeideng
-- NickBusey
-- skie
-- Theaxiom
-- Kareylo
-
-and more! (you can of course add yourself here)
+https://github.com/dereuromark/cakephp-ide-helper/graphs/contributors
