@@ -4,6 +4,12 @@ Recommended IDE (proprietary).
 - Demo Video: https://streamable.com/nnqzg
 - Demo Video element() autocomplete (NEW): https://streamable.com/ixrbg
 
+### Versions
+
+- 2018.02: OK
+- 2018.03: Broken trait support!
+- 2019.01: OK
+
 ### Must have
 
 In `Editor` => `General`
