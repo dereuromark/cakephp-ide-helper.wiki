@@ -1,6 +1,6 @@
 ## CakePHP version map
 
-| IdeHelper plugin | CakePHP core | ~PHP |
+| IdeHelper plugin | CakePHP core | PHP min |
 |---|---|---|
 |0.x|3.x|PHP 5.6|
 |1.x|4.x|PHP 7.2|
