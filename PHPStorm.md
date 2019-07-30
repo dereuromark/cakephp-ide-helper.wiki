@@ -9,6 +9,7 @@ Recommended IDE (proprietary).
 - 2018.02: OK
 - 2018.03: Broken trait support!
 - 2019.01: OK
+- 2019.02: OK
 
 ### Must have
 
