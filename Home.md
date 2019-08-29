@@ -5,10 +5,10 @@
 |0.x|3.x|PHP 5.6|
 |1.x (planned)|4.x (cake4 branch)|PHP 7.2|
 
-# IDE Support and Tips
+## IDE Support and Tips
 A few more tips on each IDE.
 
-## Recommended IDE settings
+### Recommended IDE settings
 - [PHPStorm](/dereuromark/cakephp-ide-helper/wiki/PHPStorm)
 - [Visual Studio Code](/dereuromark/cakephp-ide-helper/wiki/Visual-Studio-Code)
 - IntelliJ
@@ -16,11 +16,11 @@ A few more tips on each IDE.
 
 
 
-## Export/Import Setting files
+### Export/Import Setting files
 If someone is able to provide a settings patch for the IDE we can upload it here and provide it for all users.
 Feel free to do so per IDE :-)
 
 
-## A big thanks for their contribution to the project
+### A big thanks for their contribution to the project
 
 https://github.com/dereuromark/cakephp-ide-helper/graphs/contributors
