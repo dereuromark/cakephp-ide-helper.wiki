@@ -1,6 +1,6 @@
 This plugin is only for 3.x+.
 
-But I have a very good old working code completion shell for 2.x: [Tools.Cc shell](https://github.com/dereuromark/cakephp-tools/blob/2.x/Console/Command/CcShell.php)
+But I have a very good old working code completion shell for 2.x: [Tools.Cc shell](https://github.com/dereuromark/cakephp-tools/blob/cake2/Console/Command/CcShell.php)
 
     Console/cake tools.cc
 
