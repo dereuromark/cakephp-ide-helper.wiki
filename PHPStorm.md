@@ -20,7 +20,7 @@ In `Editor` => `General`
 - Ensure line feed at file end of Save
 
 In `Editor` => `File Types`
-- Add `*.ctp` to PHP
+- Add `*.ctp` to PHP (<= CakePHP 3.x only)
 
 In `Editor` => `Inspections` => `PHP`
 - Code smell: Too many parameters in function declaration
