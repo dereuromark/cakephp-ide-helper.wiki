@@ -11,7 +11,7 @@ Recommended IDE (proprietary).
 - 2019.01: OK
 - 2019.02: OK
 - 2019.03: OK
-- 2020.01: ?
+- 2020.01: OK (!)
 
 ### Must have
 
