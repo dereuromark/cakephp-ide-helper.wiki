@@ -9,7 +9,7 @@
 A few more tips on each IDE.
 
 ### Recommended IDE settings
-- [PHPStorm](/dereuromark/cakephp-ide-helper/wiki/PHPStorm)
+- [PhpStorm](/dereuromark/cakephp-ide-helper/wiki/PHPStorm)
 - [Visual Studio Code](/dereuromark/cakephp-ide-helper/wiki/Visual-Studio-Code)
 - IntelliJ
 - ... [add yours here]
