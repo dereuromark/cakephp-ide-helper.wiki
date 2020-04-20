@@ -1,5 +1,7 @@
 Maybe those will be solved soon...
 
+- https://youtrack.jetbrains.com/issue/WI-52508 Quoting issues
+
 ### get('Foo') on a child class
 ```php
 // behaviors() = BehaviorRegistry class (extending ObjectRegistry which has that method)
