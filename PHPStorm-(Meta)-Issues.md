@@ -1,5 +1,6 @@
 Maybe those will be solved soon...
 
+- https://youtrack.jetbrains.com/issue/WI-52799 Trait issues
 - https://youtrack.jetbrains.com/issue/WI-52508 Quoting issues
 
 ### get('Foo') on a child class
