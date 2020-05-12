@@ -38,6 +38,7 @@ In `Editor` => `CodeStyle` => `PHP`
 
 in `Plugins`:
 - Add `EditorConfig` plugin.
+- Add https://plugins.jetbrains.com/plugin/9927-deep-assoc-completion plugin (super useful!)
 
 Further links:
 - [@return void template](http://www.dereuromark.de/2015/10/05/return-null-vs-return-void/#adjusting-your-ide)
