@@ -26,7 +26,7 @@ In `Editor` => `File Types`
 In `Editor` => `Inspections` => `PHP`
 - Code smell: Too many parameters in function declaration
 - Code style: **uncheck** Unecessary fully qualified name (we need this for doc blocks)
-- General: Static method called as dynamic
+- General: Static method called as dynamic, **uncheck** if you don't want to be alerted about PHPUnit code smells.
 - PHPDoc: Missing PHPDoc comment
 - Probable bugs: Assignment in condition
 
