@@ -7,14 +7,14 @@ Recommended IDE (proprietary).
 
 ### Versions
 
-- 2018.02: OK
-- 2018.03: Broken trait support!
-- 2019.01: OK
-- 2019.02: OK
-- 2019.03: OK
-- 2020.01: OK
-- 2020.02: OK
-- 2020.03: ?
+- 2018.2: OK
+- 2018.3: Broken trait support!
+- 2019.1: OK
+- 2019.2: OK
+- 2019.3: OK
+- 2020.1: OK
+- 2020.2: OK
+- 2020.3: 2020.3.1+ recommended for meta support fully working
 
 ### Must have
 
