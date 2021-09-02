@@ -22,12 +22,9 @@ In `Editor` => `General`
 - Strip trailing spaces on save for "Modified lines".
 - Ensure line feed at file end of Save
 
-In `Editor` => `File Types`
-- Add `*.ctp` to PHP (<= CakePHP 3.x only)
-
 In `Editor` => `Inspections` => `PHP`
 - Code smell: Too many parameters in function declaration
-- Code style: **uncheck** Unecessary fully qualified name (we need this for doc blocks)
+- Code style: **uncheck** Unnecessary fully qualified name (we need this for doc blocks)
 - General: Static method called as dynamic, **uncheck** if you don't want to be alerted about PHPUnit code smells.
 - PHPDoc: Missing PHPDoc comment
 - Probable bugs: Assignment in condition
@@ -51,4 +48,10 @@ In `Languages & Frameworks` => `PHP` => `Servers` add a new Server with the curr
 Use the path mapping if you are using a vagrant box like "cakebox".
 
 In `Tools` => `External Tools` you can set up `cs-sniff` and `cs-fix` and then assign them a keyboard shortcut.
+
+### Outdated 
+(CakePHP 3 or below)
+
+In `Editor` => `File Types`
+- Add `*.ctp` to PHP (<= CakePHP 3.x only)
 
