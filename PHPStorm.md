@@ -51,6 +51,12 @@ Use the path mapping if you are using a vagrant box like "cakebox".
 
 In `Tools` => `External Tools` you can set up `cs-sniff` and `cs-fix` and then assign them a keyboard shortcut.
 
+#### Further Keyboard Adjustments
+Assign back/forward jumping in the code, e.g.
+- SHFT+CTRL+Left => Jumping one step back
+- SHFT+CTRL+Right => Jumping one step forward again
+
+
 ### Outdated 
 (CakePHP 3 or below)
 
