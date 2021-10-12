@@ -39,7 +39,7 @@ In `Editor` => `CodeStyle` => `PHP`
 - Code Conversion => Array Declaration Style: Add a comma after last element in multiline array
 
 in `Plugins`:
-- Add `EditorConfig` plugin.
+- Add `EditorConfig` plugin and activate it in `Editor` => `Code Style` => `Enable EditorConfig support`
 - Add https://plugins.jetbrains.com/plugin/9927-deep-assoc-completion plugin (super useful!)
 
 Further links:
