@@ -16,6 +16,7 @@ Recommended IDE (proprietary).
 - 2020.2: OK
 - 2020.3: 2020.3.1+ recommended for meta support fully working
 - 2021.1: OK
+- 2022.x: OK
 - 2021.2: OK
 
 ### Must have
