@@ -7,7 +7,6 @@ Recommended IDE (proprietary).
 
 ### Versions
 
-- 2018.2: OK
 - 2018.3: Broken trait support!
 - 2019.1: OK
 - 2019.2: OK
@@ -18,6 +17,7 @@ Recommended IDE (proprietary).
 - 2021.1: OK
 - 2021.2: OK
 - 2022.x: OK
+- 2023.x: OK
 
 ### Must have
 
