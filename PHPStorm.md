@@ -4,6 +4,7 @@ Recommended IDE (proprietary).
 - Demo Video: https://streamable.com/nnqzg
 - Demo Video element() autocomplete (NEW): https://streamable.com/ixrbg
 - Live Demo: https://youtu.be/a7EQvHkIb60?t=2119 (+ end of the video again)
+- Conference talk: https://www.youtube.com/watch?v=f21xHyOSdRc
 
 
 ### Must have
