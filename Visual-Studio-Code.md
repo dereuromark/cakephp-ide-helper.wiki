@@ -4,5 +4,8 @@ It works in Visual Studio Code with the [Intelephense Extension](https://marketp
 
 Phpstorm metadata override support implemented in 1.1.
 
+Also install
+https://marketplace.visualstudio.com/items?itemName=DEVSENSE.phptools-vscode
+
 ## Known Limitations
 nothing yet
