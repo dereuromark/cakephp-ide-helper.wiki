@@ -5,19 +5,6 @@ Recommended IDE (proprietary).
 - Demo Video element() autocomplete (NEW): https://streamable.com/ixrbg
 - Live Demo: https://youtu.be/a7EQvHkIb60?t=2119 (+ end of the video again)
 
-### Versions
-
-- 2018.3: Broken trait support!
-- 2019.1: OK
-- 2019.2: OK
-- 2019.3: OK
-- 2020.1: OK
-- 2020.2: OK
-- 2020.3: 2020.3.1+ recommended for meta support fully working
-- 2021.1: OK
-- 2021.2: OK
-- 2022.x: OK
-- 2023.x: OK
 
 ### Must have
 
