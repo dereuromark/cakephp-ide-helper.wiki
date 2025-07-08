@@ -8,11 +8,6 @@ Also install
 
 https://marketplace.visualstudio.com/items?itemName=DEVSENSE.phptools-vscode
 
-or
-
-https://marketplace.visualstudio.com/items?itemName=DEVSENSE.phptools-vscode
-
-The Devsense one is more powerful afaik
 
 ## Known Limitations
 nothing yet
