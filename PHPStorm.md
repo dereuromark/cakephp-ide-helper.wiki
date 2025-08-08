@@ -38,7 +38,7 @@ Further links:
 In `Languages & Frameworks` => `PHP` => `Servers` add a new Server with the current (.local) domain.
 Use the path mapping if you are using a vagrant box like "cakebox".
 
-In `Tools` => `External Tools` you can set up `cs-sniff` and `cs-fix` and then assign them a keyboard shortcut.
+In `Tools` => `External Tools` you can set up `cs-check` and `cs-fix` and then assign them a keyboard shortcut.
 
 #### Further Keyboard Adjustments
 Assign back/forward jumping in the code, e.g.
